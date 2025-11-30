@@ -1,5 +1,4 @@
-
-
+Compatible ESX FrameWork
 
 📦 esx_outlawalert – Enhanced Edition
 Détection de délits + Alertes Police + UI Wanted (NUI) + Intégration sd-aipolice
